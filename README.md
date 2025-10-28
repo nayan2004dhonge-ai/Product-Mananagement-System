@@ -25,3 +25,4 @@ product_management_system/
 Student A: Implement Product (product.py) and Category (category.py).
 Student B: Implement ProductManager (product_manager.py) and exceptions (exceptions.py).
 Student C: Implement reporting (report.py) and user interface (main.py).
+
