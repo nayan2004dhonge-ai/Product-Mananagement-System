@@ -1,0 +1,67 @@
+==========================
+Product Management System
+==========================
+
+Domain
+--------
+Retail / E-commerce / Inventory & Supply Chain Managements
+
+
+Problem Statement
+------------------
+Businesses need to maintain structured information about products to ensure accurate inventory tracking, smooth e-commerce operations, and proper supply chain management.
+Manual product tracking using spreadsheets often leads to:
+Missing or duplicate product entries
+	- Incorrect pricing
+	- Inconsistent stock levels
+This project aims to develop a Product Management System where:
+1. Products can be created with unique IDs, names, price, and category.
+2. Products can be updated, listed, or removed.
+3. Reports can summarize all products.
+4. System prevents duplicate IDs and invalid updates.
+
+students will learn:
+-------------- 
+Object-Oriented Programming (OOP): classes for Product, Category, and a ProductManager.
+Data Structures: dictionaries/lists for storing product data.
+Functions: modular methods for operations.
+Exception Handling: validating inputs and preventing duplicates.
+Reports & Summaries: generating product listings.
+Modular Programming: organizing code into multiple files.
+
+Step-by-Step Workflow for Students:
+-----------------------------------
+1. Product Class (product.py)
+    a. Define a class with attributes: id, name, price, category.
+    b. Add methods to update details and represent product information.
+2. Category Class (category.py)
+    a. Create categories for grouping products.
+    b. Store a category ID and category name.
+3. Product Manager (product_manager.py)
+   a. Handle adding, updating, removing, and listing products.
+   b. Store all products in a dictionary for quick lookup.
+4. Reports (report.py)
+   a. Generate summaries of all products.
+   b. Group products by category.
+5. Custom Exceptions (exceptions.py)
+   a. Prevent duplicate product IDs.
+   b. Handle missing product lookups.
+6. Main Program (main.py)
+   a. Build a menu-driven interface.
+   b. Allow user to:
+      Add/Update/Remove products
+      List all products
+      View reports
+
+Student Breakdown of Tasks:
+----------------------------
+1. Student A (Product & Category):
+    product.py
+    category.py
+2. Student B (Product Management):
+    product_manager.py
+    exceptions.py
+3. Student C (Reports & User Interface):
+   report.py
+   main.py
+
